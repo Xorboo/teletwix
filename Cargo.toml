@@ -11,7 +11,7 @@ keywords = ["telegram", "bot", "rust", "teloxide", "twitter"]
 [dependencies]
 teloxide = "0.17"
 log = "0.4.35"
-pretty_env_logger = "0.5"
+pretty_env_logger = "0.6.0"
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
 regex = "1.13.2"
 dotenvy = "0.15.7"
